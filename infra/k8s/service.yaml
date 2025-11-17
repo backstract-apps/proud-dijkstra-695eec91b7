@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: proud-dijkstra-695eec91b7-srv
+spec:
+  selector:
+    app: proud-dijkstra-695eec91b7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
